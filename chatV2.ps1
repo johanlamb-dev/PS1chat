@@ -6,7 +6,7 @@
 $salon  = "#chat-tours-94827-secret"
 
 # Liste de 10 mots (8 lettres max chacun, sans espace ni accent)
-$mots = @("dino", "croco", "maso", "mega", "micro", "caca", "croque", "bite", "turbo", "test")
+$mots = @("dino", "croco", "maso", "mega", "micro", "caca", "croque", "bite", "turbo", "raptor")
 
 # 2 tirages independants : le meme mot peut sortir deux fois (ex: crococroco)
 $pseudo = (Get-Random -InputObject $mots) + (Get-Random -InputObject $mots)
